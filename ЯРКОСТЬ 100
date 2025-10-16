@@ -1,0 +1,33 @@
+<!-- brightness_hack.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ЯРКОСТЬ 100% HACK</title>
+    <script>
+        // ВКЛЮЧАЕМ ЯРКОСТЬ ЧЕРЕЗ БРАУЗЕР, ЛОЛ
+        function MAX_BRIGHTNESS() {
+            // ЕБЕМ ЯРКОСТЬ CSS
+            document.body.style.filter = "brightness(1000%)";
+            document.body.style.background = "white";
+            
+            // FULLSCREEN ЯРКОСТЬ
+            document.documentElement.requestFullscreen();
+            
+            // БЕСКОНЕЧНЫЙ ЦИКЛ ЯРКОСТИ
+            setInterval(() => {
+                document.body.style.background = "#FFFFFF";
+                alert("ЯРКОСТЬ 100% АКТИВИРОВАНА, СЛЕПНИ НАХУЙ!");
+            }, 5000);
+        }
+    </script>
+    <style>
+        body {
+            background: #FFFFFF !important;
+            brightness: 1000% !important;
+        }
+    </style>
+</head>
+<body onload="MAX_BRIGHTNESS()">
+    <h1>ПОЗДРАВЛЯЮ, ТЕПЕРЬ ТЫ ОСЛЕПНЕШЬ!</h1>
+</body>
+</html>
